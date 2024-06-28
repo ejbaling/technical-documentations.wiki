@@ -72,5 +72,7 @@ sudo apt-get update
 sudo apt-get install tailscale
 ```
 ## References:
+* https://tailscale.com/download/linux/rpi-bullseye
 * https://raspberrytips.com/dhcp-server-on-raspberry-pi/
+* https://www.nextpcb.com/blog/how-to-turn-a-raspberry-pi-into-a-router
 
