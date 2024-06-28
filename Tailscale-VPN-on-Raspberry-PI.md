@@ -14,7 +14,7 @@ static domain_name_servers=10.0.0.1 8.8.8.8
 ```
 ## Install dnsmasq that includes the DHCP server
 ```
-sudo apt install DNSMasq
+sudo apt install dnsmasq
 ```
 ### Configure DNSMasq
 ```
