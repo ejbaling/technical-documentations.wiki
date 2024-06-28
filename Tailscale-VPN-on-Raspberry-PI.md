@@ -56,6 +56,33 @@ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
 sudo iptables -A FORWARD -i wlan0 -o eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo iptables -A FORWARD -i eth0 -o wlan0 -j ACCEPT
 ```
+### Apply iptables rules on restart
+Install iptables-persistent package
+```
+sudo apt-get install iptables-persistent
+```
+Rules are saved to the configuration file /etc/iptables/rules.v4 and /etc/iptables/rules.v6.
+
+Make sure service are enabled using the systemctl command:
+```
+sudo systemctl is-enabled netfilter-persistent.service
+```
+If not enable it:
+```
+sudo systemctl enable netfilter-persistent.service
+```
+To get status:
+```
+sudo systemctl status netfilter-persistent.service
+```
+To update:
+```
+sudo systemctl status netfilter-persistent.service
+```
+Displaying saved rules
+```
+cat /etc/iptables/rules.v4
+```
 ## Install Tailscale
 ### Install the apt-transport-https plugin
 ```
