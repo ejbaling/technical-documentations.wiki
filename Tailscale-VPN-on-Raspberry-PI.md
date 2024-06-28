@@ -34,4 +34,6 @@ Restart to apply changes
 sudo service dnsmasq restart
 ```
 
+## References:
+* https://raspberrytips.com/dhcp-server-on-raspberry-pi/
 
