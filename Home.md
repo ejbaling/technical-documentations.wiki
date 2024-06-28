@@ -29,5 +29,9 @@ domain-needed
 bogus-priv
 dhcp-range=10.0.0.2,10.0.0.200,255.255.240.0,12h
 ```
+Restart to apply changes
+```
+sudo service dnsmasq restart
+```
 
 
