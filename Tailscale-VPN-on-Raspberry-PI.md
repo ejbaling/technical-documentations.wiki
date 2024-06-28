@@ -33,7 +33,21 @@ Restart to apply changes
 ```
 sudo service dnsmasq restart
 ```
-
+## Install Tailscale
+### Install the apt-transport-https plugin
+```
+sudo apt-get install apt-transport-https
+```
+### Add Tailscale’s package signing key and repository
+```
+curl -fsSL https://pkgs.tailscale.com/stable/raspbian/bullseye.noarmor.gpg | sudo tee /usr/share/keyrings/tailscale-archive-keyring.gpg > /dev/null
+curl -fsSL https://pkgs.tailscale.com/stable/raspbian/bullseye.tailscale-keyring.list | sudo tee /etc/apt/sources.list.d/tailscale.list
+```
+### Install Tailscale
+```
+sudo apt-get update
+sudo apt-get install tailscale
+```
 ## References:
 * https://raspberrytips.com/dhcp-server-on-raspberry-pi/
 
