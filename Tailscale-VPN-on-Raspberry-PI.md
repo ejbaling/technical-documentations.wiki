@@ -41,6 +41,21 @@ Restart to apply changes
 ```
 sudo service dnsmasq restart
 ```
+## Set traffic forwarding
+
+```
+sudo nano /etc/sysctl.conf
+```
+Uncomment the following line to enable IP forwarding
+```
+net.ipv4.ip_forward=1
+```
+## Add iptable rules
+```
+sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
+sudo iptables -A FORWARD -i wlan0 -o eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
+sudo iptables -A FORWARD -i eth0 -o wlan0 -j ACCEPT
+```
 ## Install Tailscale
 ### Install the apt-transport-https plugin
 ```
