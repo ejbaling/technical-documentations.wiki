@@ -8,13 +8,17 @@ sudo nano /etc/dhcpcd.conf
 ```
 ```
 interface wlan0
-metric 202 # force to use this route first
+metric 202 # force to use this route
 
 interface eth0
 metric 303
 static ip_address=10.0.0.1/20
 static routers=10.0.0.1
 static domain_name_servers=10.0.0.1 8.8.8.8
+```
+Execute 'route' to check
+```
+route
 ```
 ## Install dnsmasq that includes the DHCP server
 ```
