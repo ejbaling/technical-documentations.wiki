@@ -98,6 +98,11 @@ curl -fsSL https://pkgs.tailscale.com/stable/raspbian/bullseye.tailscale-keyring
 sudo apt-get update
 sudo apt-get install tailscale
 ```
+Execute to join your Tailscale network
+```
+sudo tailscale up --accept-routes --advertise-routes=10.0.0.0/20,192.168.100.0/24 --snat-subnet-routes=false --advertise-exit-node
+```
+
 ## References:
 * https://tailscale.com/download/linux/rpi-bullseye
 * https://raspberrytips.com/dhcp-server-on-raspberry-pi/
