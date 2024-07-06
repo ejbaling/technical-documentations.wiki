@@ -1,5 +1,6 @@
 ## Create new instance from a snapshot
 Service: AWS Lightsail
+
 OS: Amazon Linux 2
 
 ## Add DNS record
