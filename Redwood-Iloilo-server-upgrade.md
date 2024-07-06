@@ -1,5 +1,5 @@
 ## Create new instance from a snapshot
-OS: Amazon Linux
+OS: Amazon Linux 2 Amazon Lightsail
 
 ## Add DNS record
 ![Screenshot 2024-07-06 184250](https://github.com/ejbaling/technical-documentations/assets/3113782/9f75e756-c5d5-4a4f-a91c-a94f4b0158ea)
