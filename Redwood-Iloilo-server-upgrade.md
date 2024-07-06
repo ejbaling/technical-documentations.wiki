@@ -27,4 +27,9 @@ sudo yum install certbot python2-certbot-apache -y
 #Request and install SSL certificate
 sudo certbot --apache
 ```
+## Deploy server
+### Using AWS CodeDeploy and AWS CodePipeline to Deploy Applications to Amazon Lightsail
+https://aws.amazon.com/blogs/compute/using-aws-codedeploy-and-aws-codepipeline-to-deploy-applications-to-amazon-lightsail/
+
+
 
