@@ -5,9 +5,9 @@ OS: Amazon Linux
 ![Screenshot 2024-07-06 184250](https://github.com/ejbaling/technical-documentations/assets/3113782/9f75e756-c5d5-4a4f-a91c-a94f4b0158ea)
 
 ## Update Apache configuration files
-Add the server alias `test.redwoodiloilo.com` in the following files
+Add the server alias `test.redwoodiloilo.com` in these files
 * /etc/httpd/conf.d/vhost.conf
-* sudo nano /etc/httpd/conf.d/vhost-le-ssl.conf
+* /etc/httpd/conf.d/vhost-le-ssl.conf
 
 Restart the web server
 `
