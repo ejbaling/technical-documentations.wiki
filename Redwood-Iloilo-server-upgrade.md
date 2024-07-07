@@ -31,5 +31,20 @@ sudo certbot --apache
 ### Using AWS CodeDeploy and AWS CodePipeline to Deploy Applications to Amazon Lightsail
 https://aws.amazon.com/blogs/compute/using-aws-codedeploy-and-aws-codepipeline-to-deploy-applications-to-amazon-lightsail/
 
+### Create an IAM user
+Do not use the same user when registering Lightsail instance for CodeDeploy. Using the same user will fail.
+
+### Create the S3 bucket
+Create a new bucket. Do not use existing bucket.
+
+### Create IAM Policy
+User Policies
+![Screenshot 2024-07-06 184250](https://github.com/ejbaling/technical-documentations/assets/3113782/6225e6c6-a15e-4b9f-b08b-0f2a664633d2)
+
+### Register Lightsail instance with CodeDeploy
+
+
+ 
+
 
 
