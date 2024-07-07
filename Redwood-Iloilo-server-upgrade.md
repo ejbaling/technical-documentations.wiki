@@ -2,10 +2,10 @@
 Service: AWS Lightsail
 
 OS: Amazon Linux 2
-
+```
 Previous instance has 512 MB memory, 2 vCPUs Processing, 20 GB SSD Storage, 512 GB Transfer
 Current instance has 1 GB memory, 2 vCPUs Processing, 40 GB SSD Storage, 1 TB Transfer
-
+```
 Configure the server using the steps below after creating an instance from a snapshot.
 
 ## Add DNS record
