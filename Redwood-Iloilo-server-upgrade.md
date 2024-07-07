@@ -27,6 +27,8 @@ sudo yum install certbot python2-certbot-apache -y
 #Request and install SSL certificate
 sudo certbot --apache
 ```
+Access https://test.redwoodiloilo.com, if there are no issues then redirect www.redwoodiloilo.com to the new instance's static IP address. 
+
 ## Deploy server
 ### Using AWS CodeDeploy and AWS CodePipeline to Deploy Applications to Amazon Lightsail
 https://aws.amazon.com/blogs/compute/using-aws-codedeploy-and-aws-codepipeline-to-deploy-applications-to-amazon-lightsail/
