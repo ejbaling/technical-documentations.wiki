@@ -1,6 +1,11 @@
 https://nimiq.github.io/tutorials/wordpress-woocommerce-installation
 
-Create a ~/wordpress folder in your home directory and follow the guide.
+### 1. Create a ~/wordpress folder in your home directory and follow the guide.
+
+### 2. Storage location: Create a folder in you home directory to store the custom WordPress data:
+`mkdir -p ~/wordpress/data ~/wordpress/database`
+
+### 3. Docker compose: Create a docker-compose.yaml file in ~/wordpress (or [download it](https://nimiq.github.io/tutorials/resources/docker-compose.yaml)) with the following content. This will instruct Docker to setup a MySQL database and install WordPress but store all the data in the folder created before. The file below runs your shop on port 8080 which is good for testing. Once every is set up, change 8080:80 to 80:80.
 
 docker-compose.yaml (creadentials are saved in Bitwarden)
 
@@ -33,4 +38,14 @@ services:
             WORDPRESS_DB_PASSWORD: wordpress
         volumes:
             - ~/wordpress/data:/var/www/html/wp-content
+```
+### 4. Adjust permissions: To be able to install a plugin, make sure
+The data folder belongs to the www-data user so that the web server can access all files with sudo chown -R www-data:www-data ~/wordpress/data/ and
+The ~/wordpress folder and all its subfolders are writable for the group with chmod -R g+w ~/wordpress.
+
+### 5. Start and stop: Open a terminal, go to ~/wordpress and run your docker with up and stop it with down.
+```
+docker-compose up     # start docker with logs printed to stdout
+docker-compose up -d  # start detached (daemon) to run in the background
+docker-compose down   # shutdown detached docker instances
 ```
