@@ -1,4 +1,4 @@
 https://nimiq.github.io/tutorials/wordpress-woocommerce-installation
 
-1. 
+Create a ~/wordpress folder in your home directory and follow the guide.
 
