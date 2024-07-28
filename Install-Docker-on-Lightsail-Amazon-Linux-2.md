@@ -7,3 +7,5 @@
 ### 4. Install docker
 `$sudo yum install docker`
 
+Note: Docker was never installed in Redwood Iloilo server since both the existing website and the planned Woo Commerce website will use the same port 443. 
+
