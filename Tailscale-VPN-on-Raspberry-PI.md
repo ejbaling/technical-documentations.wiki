@@ -77,7 +77,7 @@ sudo systemctl status netfilter-persistent.service
 ```
 To update:
 ```
-sudo systemctl status netfilter-persistent.service
+sudo netfilter-persistent save
 ```
 Displaying saved rules
 ```
