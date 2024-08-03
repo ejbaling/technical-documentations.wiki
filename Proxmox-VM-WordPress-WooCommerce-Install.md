@@ -3,5 +3,8 @@ OS: ubuntu 24.04 LTS
 ## Install Apache2
 https://ubuntu.com/server/docs/how-to-install-apache2
 
+Site should be up after running
+`sudo apt install apache2`
+
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
