@@ -1,5 +1,9 @@
 OS: ubuntu 24.04 LTS
 
+## Install Tailscale
+
+`curl -fsSL https://tailscale.com/install.sh | sh`
+
 ## Install Apache2
 https://ubuntu.com/server/docs/how-to-install-apache2
 
