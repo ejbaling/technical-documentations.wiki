@@ -55,7 +55,7 @@ sudo nano /etc/apache2/sites-available/wordpress.conf
 ```
 
 ```
-Alias /blog /usr/share/wordpress
+#Alias /blog /usr/share/wordpress
 <Directory /usr/share/wordpress>
     Options FollowSymLinks
     AllowOverride Limit Options FileInfo
