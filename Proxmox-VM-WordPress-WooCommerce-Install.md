@@ -15,12 +15,11 @@ Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access th
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
-## Install Dependencies
-`
-sudo apt update
-`
-<br />`sudo apt install ghostscript libapache2-mod-php mysql-server php php-bcmath php-curl php-imagick php-intl php-json php-mbstring php-mysql php-xml php-zip`
-
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
-<br />https://ubuntu.com/tutorials/install-and-configure-wordpress#4-configure-apache-for-wordpress
+`sudo apt install wordpress`
+## Configure Wordpress
+From user home directory, create the wordpress.conf file and write the following lines.
+<br />`sudo touch /etc/apache2/sites-available/wordpress.conf`
+<br />`sudo nano /etc/apache2/sites-available/wordpress.conf`
+
