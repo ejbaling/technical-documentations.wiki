@@ -15,6 +15,17 @@ Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access th
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
+## Install MySQL
+https://ubuntu.com/server/docs/install-and-configure-a-mysql-server
+```
+sudo apt install mysql-server
+```
+
+## Create the database and MySQL user for WordPress. 
+https://developer.wordpress.org/advanced-administration/before-install/creating-database/
+<br />https://medium.com/@alejandro-ao/how-to-create-and-configure-a-mysql-database-for-wordpress-3979bd9ce8b
+
+
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
 <br />`sudo apt install wordpress`
