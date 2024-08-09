@@ -11,7 +11,7 @@ https://ubuntu.com/server/docs/how-to-install-apache2
 
 Site should be up after running `sudo apt install apache2`. Test it using the configured IP address (e.g. http:/10.0.0.126).
 
-Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access the website using the tailnet domain (e.g. https://server.tailc2bda.ts.net).The server can be a virtual machine running on Proxmox.
+Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access the website using the tailnet domain (e.g. `https://myserver.tailc2bda.ts.net`).The server can be a virtual machine running on Proxmox.
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
@@ -96,5 +96,5 @@ define('WP_CONTENT_DIR', '/usr/share/wordpress/wp-content');
 ?>
 ```
 
-Open http://yourserver.tailc2bda.ts.net, this will open a page that will let you enter details for
+Open `https://myserver.tailc2bda.ts.net`, this will open a page that will let you enter details for
 your WordPress site including the admin username and password.
