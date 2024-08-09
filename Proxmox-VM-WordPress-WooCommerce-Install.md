@@ -96,5 +96,5 @@ define('WP_CONTENT_DIR', '/usr/share/wordpress/wp-content');
 ?>
 ```
 
-Open `https://myserver.tailc2bda.ts.net`, this will open a page that will let you enter details for
+Open `https://myserver.tailc2bda.ts.net`, this will open the page that will let you enter details for
 your WordPress site including the admin username and password.
