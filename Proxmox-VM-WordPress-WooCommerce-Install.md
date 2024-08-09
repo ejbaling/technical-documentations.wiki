@@ -19,7 +19,7 @@ To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 `
 sudo apt update
 `
-<br />`sudo apt install apache2 ghostscript libapache2-mod-php mysql-server php php-bcmath php-curl php-imagick php-intl php-json php-mbstring php-mysql php-xml php-zip`
+<br />`sudo apt install ghostscript libapache2-mod-php mysql-server php php-bcmath php-curl php-imagick php-intl php-json php-mbstring php-mysql php-xml php-zip`
 
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
