@@ -15,20 +15,35 @@ Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access th
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
-## Install MySQL
+## Install MySQL and check the status.
 https://ubuntu.com/server/docs/install-and-configure-a-mysql-server
 ```
 sudo apt install mysql-server
+sudo service mysql status
 ```
 
 ## Create the database and MySQL user for WordPress. 
 https://developer.wordpress.org/advanced-administration/before-install/creating-database/
 <br />https://medium.com/@alejandro-ao/how-to-create-and-configure-a-mysql-database-for-wordpress-3979bd9ce8b
 
+MySQL root password is unknown after the installation. To create a user for WordPress, login as the system root user.
+This will not prompt for a password.
+```
+sudo mysql -u root
+```
+Create the database and the user granting all privileges for that database.
+```
+mysql> CREATE DATABASE wordpress;
+mysql> CREATE USER "wordpress"@"localhost" IDENTIFIED BY "newpassword";
+mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"localhost";
+mysql> FLUSH PRIVILEGES;
+```
 
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
-<br />`sudo apt install wordpress`
+```
+sudo apt install wordpress
+```
 
 ## Configure Wordpress
 From user home directory, create the wordpress.conf file and write the following lines.
@@ -65,4 +80,18 @@ sudo a2ensite wordpress
 Reload apache2 to apply these changes.
 ```
 sudo systemctl reload apache2.service
+```
+Create the configuration file and add the MySQL DB credentials.
+```
+sudo touch config-redwoodiloilo.tailc2bda.ts.net.php
+```
+Write following lines.
+```
+<?php
+define('DB_NAME', 'wordpress');
+define('DB_USER', 'wordpress');
+define('DB_PASSWORD', 'yourpasswordhere');
+define('DB_HOST', 'localhost');
+define('WP_CONTENT_DIR', '/usr/share/wordpress/wp-content');
+?>
 ```
