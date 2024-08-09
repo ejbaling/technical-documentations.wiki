@@ -103,3 +103,8 @@ sudo chown -R www-data:www-data PATH_TO_YOUR_WORDPRESS_FOLDER
 
 Open `https://myserver.tailc2bda.ts.net`, this will open the page that will let you enter details for
 your WordPress site including the admin username and password.
+
+To enable update to the latest version, edit /usr/share/wordpress/wp-config.php set WP_AUTO_UPDATE_CORE to true.
+```
+define( 'WP_AUTO_UPDATE_CORE', true);
+```
