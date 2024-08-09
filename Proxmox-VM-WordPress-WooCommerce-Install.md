@@ -17,9 +17,41 @@ To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
-`sudo apt install wordpress`
+<br />`sudo apt install wordpress`
+
 ## Configure Wordpress
 From user home directory, create the wordpress.conf file and write the following lines.
-<br />`sudo touch /etc/apache2/sites-available/wordpress.conf`
-<br />`sudo nano /etc/apache2/sites-available/wordpress.conf`
+```
+sudo touch /etc/apache2/sites-available/wordpress.conf
+```
+```
+sudo nano /etc/apache2/sites-available/wordpress.conf
+```
 
+```
+Alias /blog /usr/share/wordpress
+<Directory /usr/share/wordpress>
+    Options FollowSymLinks
+    AllowOverride Limit Options FileInfo
+    DirectoryIndex index.php
+    Order allow,deny
+    Allow from all
+</Directory>
+<Directory /usr/share/wordpress/wp-content>
+    Options FollowSymLinks
+    Order allow,deny
+    Allow from all
+</Directory>
+```
+Disable the default apache2 page.
+```
+sudo a2dissite 000-default
+```
+Enable the new Wordpress site. 'wordpress' is the configuration file name.
+```
+sudo a2ensite wordpress
+```
+Reload apache2 to apply these changes.
+```
+sudo systemctl reload apache2.service
+```
