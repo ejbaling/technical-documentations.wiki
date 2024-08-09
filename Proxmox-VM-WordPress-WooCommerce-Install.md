@@ -96,5 +96,10 @@ define('WP_CONTENT_DIR', '/usr/share/wordpress/wp-content');
 ?>
 ```
 
+Update folder (/usr/share/wordpress) ownership to www-data.
+```
+sudo chown -R www-data:www-data PATH_TO_YOUR_WORDPRESS_FOLDER
+```
+
 Open `https://myserver.tailc2bda.ts.net`, this will open the page that will let you enter details for
 your WordPress site including the admin username and password.
