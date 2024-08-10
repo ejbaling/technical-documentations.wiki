@@ -188,3 +188,8 @@ Enable auto updates by adding the following line in /usr/share/wordpress/wp-conf
 ```
 define( 'WP_AUTO_UPDATE_CORE', true);
 ```
+
+Reload apache2 to apply these changes.
+```
+sudo systemctl reload apache2.service
+```
