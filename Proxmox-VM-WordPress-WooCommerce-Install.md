@@ -118,7 +118,55 @@ If you cannot update to the latest version then you can manually update it. This
 everything. Manual update involves replacing all folders and files in /usr/shared/wordpress folder that can cause issues when
 new functionalities cannot access objects in you MySQL database.
 
-Add the following lines before `require_once(ABSPATH . 'wp-settings.php');`
+Delete existing `wordpress` database
+
+`sudo mysql -u root`
+```
+mysql>DROP DATABASE wordpress;
+mysql>CREATE DATABASE wordpress;
+```
+Grant all privileges to the user created previously on that database
+```
+mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"localhost";
+mysql> FLUSH PRIVILEGES;
+```
+
+Download the latest WordPress version.
+```
+cd /tmp && wget https://wordpress.org/latest.tar.gz
+```
+
+Uncompress the tarball, this will create the `wordpress` directory.
+```
+tar -xvf latest.tar.gz
+```
+
+Delete the existing /usr/share/wordpress folder and copy the new folder to /usr/share/
+```
+sudo rm -rf /usr/share/wordpress
+sudo cp -R wordpress /usr/share/
+sudo mkdir /usr/share/wordpress/wp-content/uploads
+```
+
+Change the ownership of /usr/share/wordpress to www-data
+```
+sudo chown -R www-data:www-data /usr/share/wordpress
+```
+
+Change the folder's permissions.
+```
+sudo chmod -R 755 /usr/share/wordpress
+```
+
+Restart apache2
+```
+sudo systemctl reload apache2.service
+```
+
+Open `https://myserver.tailc2bda.ts.net`, this will open the WordPress istall page that will let you enter details for
+your WordPress site including the admin username and password.
+
+After the installation process, edit /usr/share/wordpress/wp-config.php and add the following lines before `require_once(ABSPATH . 'wp-settings.php');`
 ```
 if ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
 $_SERVER['HTTPS']='on';
