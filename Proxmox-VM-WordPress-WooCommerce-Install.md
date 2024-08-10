@@ -39,6 +39,11 @@ mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"localhost";
 mysql> FLUSH PRIVILEGES;
 ```
 
+## Install Dependencies
+```
+sudo apt install php php-mysql
+```
+
 ## Install WordPress
 https://ubuntu.com/server/docs/how-to-install-and-configure-wordpress
 ```
@@ -107,4 +112,14 @@ your WordPress site including the admin username and password.
 To enable update to the latest version, edit /usr/share/wordpress/wp-config.php set WP_AUTO_UPDATE_CORE to true.
 ```
 define( 'WP_AUTO_UPDATE_CORE', true);
+```
+
+If you cannot update to the latest version then you can manually update it. This only applies if you have a fresh install of
+everything. Manual update involves replacing all folders and files in /usr/shared/wordpress folder that can cause issues when
+new functionalities cannot access objects in you MySQL database.
+
+Add the following lines before `require_once(ABSPATH . 'wp-settings.php');`
+```
+if ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
+$_SERVER['HTTPS']='on';
 ```
