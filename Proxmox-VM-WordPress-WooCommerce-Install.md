@@ -88,7 +88,7 @@ sudo systemctl reload apache2.service
 ```
 Create the configuration file and add the MySQL DB credentials.
 ```
-sudo touch config-redwoodiloilo.tailc2bda.ts.net.php
+sudo touch /etc/wordpress/config-redwoodiloilo.tailc2bda.ts.net.php
 ```
 Write following lines.
 ```
