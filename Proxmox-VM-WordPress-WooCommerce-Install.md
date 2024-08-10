@@ -180,8 +180,8 @@ If you cannot login because of the error - cookies is not enabled in your browse
 After the installation process, edit /usr/share/wordpress/wp-config.php and add the following lines before `require_once(ABSPATH . 'wp-settings.php');`.
 This wil fix the broken css issue when you use https to open your WordPress site.
 ```
-if ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
-$_SERVER['HTTPS']='on';
+if (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
+    $_SERVER['HTTPS'] = 'on';
 ```
 
 Enable auto updates by adding the following line in /usr/share/wordpress/wp-config.php.
