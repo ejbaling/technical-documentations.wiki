@@ -183,3 +183,8 @@ This wil fix the broken css issue when you use https to open your WordPress site
 if ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
 $_SERVER['HTTPS']='on';
 ```
+
+Enable auto updates by adding the following line in /usr/share/wordpress/wp-config.php.
+```
+define( 'WP_AUTO_UPDATE_CORE', true);
+```
