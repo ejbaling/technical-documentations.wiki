@@ -172,12 +172,13 @@ sudo systemctl reload apache2.service
 Open `http://myserver.tailc2bda.ts.net` (use http not https at this stage), this will open the WordPress install page that will let you enter details for
 your WordPress site including the admin username and password.
 
-If you use http then the site will look as broken because we access the site using https while the WordPress Theme use http.
+If you use https then the site will look as broken because we access the site using https while the WordPress Theme use http.
 The following section will fix this.
 
 If you cannot login because of the error - cookies is not enabled in your browser then restart your host or virtual machine.
 
-After the installation process, edit /usr/share/wordpress/wp-config.php and add the following lines before `require_once(ABSPATH . 'wp-settings.php');`
+After the installation process, edit /usr/share/wordpress/wp-config.php and add the following lines before `require_once(ABSPATH . 'wp-settings.php');`.
+This wil fix the broken css issue when you use https to open your WordPress site.
 ```
 if ($_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')
 $_SERVER['HTTPS']='on';
