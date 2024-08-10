@@ -131,6 +131,12 @@ mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"localhost";
 mysql> FLUSH PRIVILEGES;
 ```
 
+Update the password if you forgot it.
+```
+mysql>ALTER USER "wordpress"@"localhost" IDENTIFIED BY "newpassword";
+mysql>FLUSH PRIVILEGES;
+```
+
 Download the latest WordPress version.
 ```
 cd /tmp && wget https://wordpress.org/latest.tar.gz
@@ -163,8 +169,13 @@ Restart apache2
 sudo systemctl reload apache2.service
 ```
 
-Open `https://myserver.tailc2bda.ts.net`, this will open the WordPress istall page that will let you enter details for
+Open `http://myserver.tailc2bda.ts.net` (use http not https at this stage), this will open the WordPress install page that will let you enter details for
 your WordPress site including the admin username and password.
+
+If you use http then the site will look as broken because we access the site using https while the WordPress Theme use http.
+The following section will fix this.
+
+If you cannot login because of the error - cookies is not enabled in your browser then restart your host or virtual machine.
 
 After the installation process, edit /usr/share/wordpress/wp-config.php and add the following lines before `require_once(ABSPATH . 'wp-settings.php');`
 ```
