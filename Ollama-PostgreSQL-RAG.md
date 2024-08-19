@@ -8,7 +8,7 @@ https://hub.docker.com/r/ollama/ollama
 `sudo docker exec -t ollama ollama run llama3.1:8b`
 
 References:
-https://dev.to/pavelee/colamma-ollama-as-your-ai-coding-assistant-local-machine-and-free-5694
-https://github.com/rapidloop/ragdemo?tab=readme-ov-file
-https://medium.com/@manoranjan.rajguru/rag-with-function-calling-hybrid-search-on-postgresql-locally-with-ollama-c8019900fb54
+* https://dev.to/pavelee/colamma-ollama-as-your-ai-coding-assistant-local-machine-and-free-5694
+* https://github.com/rapidloop/ragdemo?tab=readme-ov-file
+* https://medium.com/@manoranjan.rajguru/rag-with-function-calling-hybrid-search-on-postgresql-locally-with-ollama-c8019900fb54
 
