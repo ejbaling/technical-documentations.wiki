@@ -53,6 +53,8 @@ port: /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_9cdcf402bfdb
 adapter: ezsp (Only add if you have the Sonoff Zigbee Dongle-E)
 ```
 3: Click Save. Go back to the Info tab and click Start.
+4. Check the log if you got any errors.
+
 
 
 
