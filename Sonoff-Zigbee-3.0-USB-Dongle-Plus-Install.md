@@ -39,6 +39,21 @@ Populate this section
 
 6. Click Zigbee2MQTT and click Install
 
+### Configure Zigbee2MQTT
+1. Click the Configuration tab and enter the following
+```
+server: mqtt://core-mosquitto:1883
+user: your-mqtt-user
+password: password
+```
+
+2. Copy and paste the DEVLINK value from Settings->System->Hardware->ALL HARDWARE->ttyUSB0
+```
+port: /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_9cdcf402bfdbed11a854e72d62c613ac-if00-port0
+adapter: ezsp (Only add if you have the Sonoff Zigbee Dongle-E)
+```
+
+
 
 
 
