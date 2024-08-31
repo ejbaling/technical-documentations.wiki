@@ -52,6 +52,7 @@ password: password
 port: /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_9cdcf402bfdbed11a854e72d62c613ac-if00-port0
 adapter: ezsp (Only add if you have the Sonoff Zigbee Dongle-E)
 ```
+3: Click Save. Go back to the Info tab and click Start.
 
 
 
