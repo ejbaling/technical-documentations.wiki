@@ -21,3 +21,25 @@ Will use the method 1 as recommended.
 8. Done
 
 Reference: https://smarthomescene.com/guides/how-to-passthrough-usb-devices-to-home-assistant-in-proxmox/
+
+### Create MQTT User
+Populate this section
+
+### Install MQTT Broker
+Populate this section
+
+### Install Zigbee2MQTT
+1. Go to Settings->Add-ons->Add-on Store
+2. Click on the 3 dots at the top right, click Repositories
+3. Copy and paste the following URL https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
+4. Click Add
+5. Refresh your browser, you should the same as below
+
+![Screenshot 2024-09-01 105030](https://github.com/user-attachments/assets/4e33baa7-4819-421d-a18d-13b5da439fd2)
+
+6. Click Zigbee2MQTT and click Install
+
+
+
+
+
