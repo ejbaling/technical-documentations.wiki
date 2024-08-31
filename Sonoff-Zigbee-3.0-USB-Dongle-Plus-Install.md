@@ -1,0 +1,1 @@
+Hardware: Sonoff Zigbee 3.0 USB Dongle Plus
