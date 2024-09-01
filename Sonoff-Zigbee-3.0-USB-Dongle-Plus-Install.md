@@ -50,7 +50,7 @@ password: password
 2. Copy and paste the DEVLINK value from Settings->System->Hardware->ALL HARDWARE->ttyUSB0
 ```
 port: /dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_9cdcf402bfdbed11a854e72d62c613ac-if00-port0
-adapter: ezsp (Only add if you have the Sonoff Zigbee Dongle-E)
+adapter: ezsp (Add only if you get the "Error: Failed to connect to the adapter (Error: SRSP - SYS - ping after 6000ms)")
 ```
 3: Click Save. Go back to the Info tab and click Start.
 4. Check the log if you got any errors.
