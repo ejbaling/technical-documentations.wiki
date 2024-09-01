@@ -28,7 +28,7 @@ Populate this section
 ### Install MQTT Broker
 Populate this section
 
-### Install Zigbee2MQTT
+### Install Zigbee2MQTT (https://www.youtube.com/watch?v=4y_dDgo0i2g)
 1. Go to Settings->Add-ons->Add-on Store
 2. Click on the 3 dots at the top right, click Repositories
 3. Copy and paste the following URL https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
