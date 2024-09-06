@@ -50,7 +50,12 @@ Update /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 #bind-address            = 127.0.0.1
 bind-address            = 127.0.0.1
+```
 
+Restart MySQL
+```
+sudo systemctl restart mysql
+```
 
 ## Access MySQL using DBeaver Community
 * https://stackoverflow.com/questions/15663001/remote-connections-mysql-ubuntu
