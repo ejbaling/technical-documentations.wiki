@@ -39,7 +39,7 @@ mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"localhost";
 mysql> FLUSH PRIVILEGES;
 ```
 
-Allow remote access using DBeaver Community
+## Allow remote access using DBeaver Community
 ```
 mysql> CREATE USER "wordpress"@"%" IDENTIFIED BY "newpassword";
 mysql> GRANT ALL PRIVILEGES ON wordpress.* TO "wordpress"@"%";
@@ -57,7 +57,6 @@ Restart MySQL
 sudo systemctl restart mysql
 ```
 
-## Access MySQL using DBeaver Community
 * https://stackoverflow.com/questions/15663001/remote-connections-mysql-ubuntu
 * https://stackoverflow.com/questions/1559955/host-xxx-xx-xxx-xxx-is-not-allowed-to-connect-to-this-mysql-server
 * https://stackoverflow.com/questions/50379839/connection-java-mysql-public-key-retrieval-is-not-allowed
