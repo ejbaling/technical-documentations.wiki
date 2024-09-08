@@ -1,5 +1,5 @@
 OS: ubuntu-24.04lts
-Database: MySQL
+Database: MySQL Ver 8.0.39-0ubuntu0.24.04.2 for Linux on x86_64 ((Ubuntu))
 
 ## Create a new database and a new user
 
@@ -35,7 +35,7 @@ sudo docker run --rm --entrypoint cat traccar/traccar:latest /opt/traccar/conf/t
     <!-- Documentation: https://www.traccar.org/configuration-file/ -->
 
     <entry key='database.driver'>com.mysql.cj.jdbc.Driver</entry>
-    <entry key='database.url'>jdbc:mysql://10.0.0.132/traccar?zeroDateTimeBehavior=round;serverTimezone=Pacific/Auckland;allowPublicKeyRetrieval=true;useSSL=false;allowMultiQueries=true;autoReconnect=true;useUnicode=yes;characterEncoding=UTF-8;sessionVariables=sql_mode=''</entry>
+    <entry key='database.url'>jdbc:mysql://10.0.0.132:3306/traccar?zeroDateTimeBehavior=round&amp;serverTimezone=Pacific/Auckland&amp;allowPublicKeyRetrieval=true&amp;useSSL=false&amp;allowMultiQueries=true&amp;autoReconnect=true&amp;useUnicode=yes&amp;characterEncoding=UTF-8&amp;sessionVariables=sql_mode=''</entry>
     <entry key='database.user'>traccar</entry>
     <entry key='database.password'>your-database-password</entry>
 
