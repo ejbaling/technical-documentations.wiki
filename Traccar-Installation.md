@@ -1,4 +1,5 @@
 OS: ubuntu-24.04lts
+
 Database: MySQL Ver 8.0.39-0ubuntu0.24.04.2 for Linux on x86_64 ((Ubuntu))
 
 ## Create a new database and a new user
