@@ -13,10 +13,18 @@ mysql> GRANT ALL PRIVILEGES ON traccar.* TO "traccar"@"localhost";
 mysql> GRANT ALL PRIVILEGES ON traccar.* TO "traccar"@"%";
 mysql> FLUSH PRIVILEGES;
 ```
-## Install Traccar
-Download the latest installer
+## Install Traccar - Docker
+1. Create work directories and files:
 ```
-wget https://www.traccar.org/download/traccar-linux-64-latest.zip
+sudo mkdir -p /opt/traccar/logs /opt/traccar/conf
+sudo touch /opt/traccar/conf/traccar.xml
+sudo touch /opt/traccar/traccar.xml
+sudo chmod R 755 /opt/traccar/traccar.xml
+sudo chown -R emmanuel:emmanuel /opt/traccar/traccar.xml 
+```
+2. Get default traccar.xml:
+```
+sudo docker run --rm --entrypoint cat traccar/traccar:latest /opt/traccar/conf/traccar.xml > /opt/traccar/traccar.xml
 ```
 
 
