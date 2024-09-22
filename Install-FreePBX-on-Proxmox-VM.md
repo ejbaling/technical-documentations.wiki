@@ -6,3 +6,12 @@ OS: Debian 12
 * Guided - use entire disk
 * All files in one partition (recommended for new users)
 * For software selection step, only check "SSH server" and "standard system utilities"
+2. Add Debian user to sudo group using usermod
+Using the root account, run command
+```
+usermod -aG sudo emmanuel
+```
+To run root level commands, switch to the root user
+```
+su root
+```
