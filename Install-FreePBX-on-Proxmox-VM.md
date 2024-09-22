@@ -15,3 +15,5 @@ To run root level commands, switch to the root user
 ```
 su root
 ```
+
+2. 
