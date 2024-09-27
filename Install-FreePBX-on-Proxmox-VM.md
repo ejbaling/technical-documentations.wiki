@@ -16,4 +16,10 @@ To run root level commands, switch to the root user
 su root
 ```
 
-2. 
+## FreePBX 17 Installation - https://sangomakb.atlassian.net/wiki/spaces/FP/pages/230326391/FreePBX+17+Installation
+Run the install script - ssh to the Debian 12 system as 'root' user and run the following commands
+```
+cd /tmp
+wget https://github.com/FreePBX/sng_freepbx_debian_install/raw/master/sng_freepbx_debian_install.sh  -O /tmp/sng_freepbx_debian_install.sh
+bash /tmp/sng_freepbx_debian_install.sh
+```
