@@ -13,8 +13,10 @@ usermod -aG sudo emmanuel
 ```
 To run root level commands, switch to the root user
 ```
-su root
+su -
 ```
+
+Do not just use `su`, install will break.
 
 ## FreePBX 17 Installation - https://sangomakb.atlassian.net/wiki/spaces/FP/pages/230326391/FreePBX+17+Installation
 Run the install script - ssh to the Debian 12 system as 'root' user and run the following commands
