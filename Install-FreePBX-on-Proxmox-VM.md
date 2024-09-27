@@ -23,3 +23,5 @@ cd /tmp
 wget https://github.com/FreePBX/sng_freepbx_debian_install/raw/master/sng_freepbx_debian_install.sh  -O /tmp/sng_freepbx_debian_install.sh
 bash /tmp/sng_freepbx_debian_install.sh
 ```
+Post install message:
+![Screenshot 2024-09-27 205720](https://github.com/user-attachments/assets/44254467-3d54-45a1-88c0-ca1870a7829c)
