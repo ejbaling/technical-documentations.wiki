@@ -43,5 +43,4 @@ In your browser, enter http://10.0.0.134
 
 * Enable Sangoma firewall. Follow the steps until you see the dashboard.
 
-
-
+When audio is not working then do not set External Address in NAT Settings and the External Ip Address field in SIP Settings.
