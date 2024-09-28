@@ -34,6 +34,11 @@ Run
 fwconsole ma refreshsignatures
 ```
 
+Fail2ban is causing a lot of access issues. Delete it.
+```
+rm -rf /etc/fail2ban
+```
+
 In your browser, enter http://10.0.0.134
 
 * Enable Sangoma firewall. Follow the steps until you see the dashboard.
