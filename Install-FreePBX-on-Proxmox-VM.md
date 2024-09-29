@@ -44,3 +44,43 @@ In your browser, enter http://10.0.0.134
 * Enable Sangoma firewall. Follow the steps until you see the dashboard.
 
 When audio is not working then do not set External Address in NAT Settings and the External Ip Address field in SIP Settings.
+
+## Cisco SPA 112 Setup
+Access URL - http://10.0.0.135
+
+### Quick Setup
+```
+Proxy: 10.0.0.134:8858
+Display Name: 200
+User Id: 200
+Password: your-assigned-password
+```
+### SIP Parameters
+```
+SIP TCP Port Min: 8858
+SIP TCP Port Max: 8858
+```
+### RTP Parameters
+```
+RTP Port Min: 19801
+RTP Port Max: 20000
+```
+### Line 1 -> SIP Settings
+```
+SIP Transport: UDP
+SIP Port: 8858
+```
+### Line 1 -> Proxy and Registration
+```
+Proxy: 10.0.0.134:8858
+```
+### Line -> Subscriber Information
+```
+Display Name: 200
+User ID: 200
+Password: your-assigned-Password
+Use Auth ID: no
+```
+
+
+
