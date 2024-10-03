@@ -29,6 +29,11 @@ Post install message:
 
 ![Screenshot 2024-09-27 205720](https://github.com/user-attachments/assets/44254467-3d54-45a1-88c0-ca1870a7829c)
 
+Switch to root user
+```
+su -
+```
+
 Run
 ```
 fwconsole ma refreshsignatures
@@ -37,6 +42,12 @@ fwconsole ma refreshsignatures
 Fail2ban is causing a lot of access issues. Delete it.
 ```
 rm -rf /etc/fail2ban
+```
+
+Add trusted devices for web access
+```
+fwconsole firewall add trusted 10.0.0.23/20
+fwconsole firewall add trusted 100.87.102.97/32
 ```
 
 In your browser, enter http://10.0.0.134
