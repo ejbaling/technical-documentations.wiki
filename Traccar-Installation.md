@@ -53,6 +53,11 @@ sudo docker run --name traccar --hostname traccar --detach --restart unless-stop
 http://10.0.0.132
 ```
 
+## Setup Tailscale Funnel
+Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access the website using the tailnet domain (e.g. `https://myserver.tailc2bda.ts.net`).The server can be a virtual machine running on Proxmox.
+
+To disable the proxy, run: `sudo tailscale funnel -https=443 off`
+
 
 
 
