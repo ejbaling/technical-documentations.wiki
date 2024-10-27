@@ -4,6 +4,8 @@ Reference: https://www.youtube.com/watch?v=AYl3A3ac7bg&ab_channel=DevOpsCoach
 * OS: ubuntu-24.0lts
 * Docker version 27.3.1, build ce12230
 
+## Pre-requisite
+
 ## Install from Docker image
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker/
 
@@ -76,4 +78,16 @@ with the solution from this page https://github.com/peter-evans/docker-compose-h
 ```
 test: ["CMD-SHELL", "pg_isready -d sonar -U sonar"]
 ```
+
+[Elasticsearch: Max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]](https://stackoverflow.com/questions/51445846/elasticsearch-max-virtual-memory-areas-vm-max-map-count-65530-is-too-low-inc)
+
+Update /etc/sysctl.conf by adding
+vm.max_map_count = 262144
+
+Also run
+```
+sysctl -w vm.max_map_count=262144
+systemctl restart docker
+```
+
 
