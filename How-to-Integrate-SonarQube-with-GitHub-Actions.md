@@ -9,10 +9,10 @@ https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-serv
 
 Create sonarqube directory and create sonarqube.yaml
 ```
-emmanuel@ubuntu-server:~/sonarqube$ touch sonarqube.yaml
+emmanuel@ubuntu-server:~/sonarqube$ touch docker-compose.yaml
 emmanuel@ubuntu-server:~/sonarqube$ ls -l
 total 4
--rw-rw-r-- 1 emmanuel emmanuel 229 Oct 27 07:51 sonarqube.yaml
+-rw-rw-r-- 1 emmanuel emmanuel 229 Oct 27 07:51 docker-compose.yaml
 emmanuel@ubuntu-server:~/sonarqube$
 ```
 Content copied from the link
@@ -62,3 +62,9 @@ volumes:
   postgresql:
   postgresql_data:
 ```
+
+Start the container by using Docker compose
+```
+sudo docker compose up
+```
+
