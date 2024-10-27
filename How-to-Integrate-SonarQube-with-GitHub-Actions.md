@@ -29,7 +29,7 @@ services:
     environment:
       SONAR_JDBC_URL: jdbc:postgresql://db:5432/sonar
       SONAR_JDBC_USERNAME: sonar
-      SONAR_JDBC_PASSWORD: sonar
+      SONAR_JDBC_PASSWORD: <your-password>
     volumes:
       - sonarqube_data:/opt/sonarqube/data
       - sonarqube_extensions:/opt/sonarqube/extensions
@@ -48,7 +48,7 @@ services:
     container_name: postgresql
     environment:
       POSTGRES_USER: sonar
-      POSTGRES_PASSWORD: sonar
+      POSTGRES_PASSWORD: <your-password>
       POSTGRES_DB: sonar
     volumes:
       - postgresql:/var/lib/postgresql
@@ -66,5 +66,14 @@ volumes:
 Start the container by using Docker compose
 ```
 sudo docker compose up
+```
+
+If you are getting "FATAL: role "root" does not exist." Replace the line
+```
+test: ["CMD-SHELL", "pg_isready"]
+```
+with
+```
+test: ["CMD-SHELL", "pg_isready -d sonar -U sonar"]
 ```
 
