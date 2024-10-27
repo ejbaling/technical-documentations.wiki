@@ -72,7 +72,7 @@ If you are getting "FATAL: role "root" does not exist." Replace the line
 ```
 test: ["CMD-SHELL", "pg_isready"]
 ```
-with solution from this page https://github.com/peter-evans/docker-compose-healthcheck/issues/16
+with the solution from this page https://github.com/peter-evans/docker-compose-healthcheck/issues/16
 ```
 test: ["CMD-SHELL", "pg_isready -d sonar -U sonar"]
 ```
