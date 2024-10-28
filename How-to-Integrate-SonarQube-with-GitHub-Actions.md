@@ -99,3 +99,23 @@ Run sudo tailscale funnel --bg 80 to expose the web server publicly. Access the 
 
 To disable the proxy, run: sudo tailscale funnel -https=443 off
 
+## Run analysis on your peoject
+1. Login to you SonarQube server. On you first login, use the default username admin and password admin.
+2. Create a new project. You will assign this project's name when you run the scanner.
+3. Get the command for running the analysis. 
+   * Select Analysis Method: Locally.
+   * Download the Scanner for Windows. 
+   * Extract the file. 
+   * In the folder created, go inside the conf folder. 
+   * Update the line to point to the SonarQube server URL
+     ```
+     sonar.host.url=https://sonarqube.your-server.ts.net
+     ```
+4. Launch a Windows command prompt. Set your current directory to the extracted zip file's bin folder.
+5. Run the SonarQube analysis command
+```
+.\sonar-scanner.bat -D"sonar.projectKey=local-test-project" -D"sonar.sources=.\laundryapp\." -D"sonar.host.url=https://sonarqube.your-server.ts.net" -D"sonar.token=sqp_9bd66c58d57767a3649ccacbd51bee58eb04d4fc"
+```
+
+
+
