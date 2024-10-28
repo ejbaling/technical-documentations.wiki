@@ -32,6 +32,7 @@ services:
     hostname: sonarqube
     container_name: sonarqube
     read_only: true
+    restart: unless-stopped
     depends_on:
       db:
         condition: service_healthy
@@ -55,6 +56,7 @@ services:
       retries: 5
     hostname: postgresql
     container_name: postgresql
+    restart: unless-stopped
     environment:
       POSTGRES_USER: sonar
       POSTGRES_PASSWORD: <your-password>
