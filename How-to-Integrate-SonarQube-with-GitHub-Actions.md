@@ -99,7 +99,7 @@ Run sudo tailscale funnel --bg 80 to expose the web server publicly. Access the 
 
 To disable the proxy, run: sudo tailscale funnel -https=443 off
 
-## Run analysis on your peoject
+## Run analysis on your project
 1. Login to you SonarQube server. On you first login, use the default username admin and password admin.
 2. Create a new project. You will assign this project's name when you run the scanner.
 3. Get the command for running the analysis. 
