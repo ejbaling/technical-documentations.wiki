@@ -11,9 +11,9 @@ https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-serv
 
 Create the volumes with the following commands: 
 ```
-$> docker volume create --name sonarqube_data
-$> docker volume create --name sonarqube_logs
-$> docker volume create --name sonarqube_extensions
+emmanuel@ubuntu-server:~/sonarqube$ sudo docker volume create --name sonarqube_data
+emmanuel@ubuntu-server:~/sonarqube$ sudo docker volume create --name sonarqube_logs
+emmanuel@ubuntu-server:~/sonarqube$ sudo docker volume create --name sonarqube_extensions
 ```
 
 Create sonarqube directory and create sonarqube.yaml
