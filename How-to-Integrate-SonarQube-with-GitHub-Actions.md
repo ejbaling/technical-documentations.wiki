@@ -9,6 +9,13 @@ Reference: https://www.youtube.com/watch?v=AYl3A3ac7bg&ab_channel=DevOpsCoach
 ## Install from Docker image
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker/
 
+Create the volumes with the following commands: 
+```
+$> docker volume create --name sonarqube_data
+$> docker volume create --name sonarqube_logs
+$> docker volume create --name sonarqube_extensions
+```
+
 Create sonarqube directory and create sonarqube.yaml
 ```
 emmanuel@ubuntu-server:~/sonarqube$ touch docker-compose.yaml
