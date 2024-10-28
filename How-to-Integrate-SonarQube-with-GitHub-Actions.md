@@ -119,7 +119,7 @@ To disable the proxy, run: sudo tailscale funnel -https=443 off
      sonar.host.url=https://sonarqube.your-server.ts.net
      ```
 4. Launch a Windows command prompt. Set your current directory to the extracted zip file's bin folder.
-5. Run the SonarQube analysis command
+5. Run the SonarQube analysis command from step 3
 ```
 .\sonar-scanner.bat -D"sonar.projectKey=local-test-project" -D"sonar.sources=.\laundryapp\." -D"sonar.host.url=https://sonarqube.your-server.ts.net" -D"sonar.token=sqp_9bd66c58d57767a3649ccacbd51bee58eb04d4fc"
 ```
