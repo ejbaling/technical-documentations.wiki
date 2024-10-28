@@ -76,7 +76,7 @@ volumes:
 
 Start the container by using Docker compose
 ```
-sudo docker compose up
+sudo docker compose up -d
 ```
 
 If you are getting "FATAL: role "root" does not exist." Replace the line
