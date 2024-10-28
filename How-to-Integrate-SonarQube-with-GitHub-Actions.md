@@ -118,7 +118,7 @@ To disable the proxy, run: sudo tailscale funnel -https=443 off
      ```
      sonar.host.url=https://sonarqube.your-server.ts.net
      ```
-   * Take note of the ommand for running the analysis.
+   * Take note of the command for running the analysis.
 4. Launch a Windows command prompt. Set your current directory to the extracted zip file's bin folder.
 5. Run the SonarQube analysis command from step 3
 ```
