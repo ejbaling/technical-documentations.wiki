@@ -148,7 +148,7 @@ const SonarqubeScanner = require("sonarqube-scanner").default;
 const sonarqubeScanner = SonarqubeScanner(
   {
     serverUrl: "https://sonarqube.your-server.ts.net",
-    token: "sqp_5cbdbc787498ec66ef10c6341a9aeb23aa7a57d6",
+    token: "your-token",
     options: {
       "sonar.sources": "src",
       "sonar.tests": "test",
