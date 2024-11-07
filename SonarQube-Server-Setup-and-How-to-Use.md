@@ -136,7 +136,7 @@ npm install -save jest
 ```  
 
 Install sonarqube-scanner, jest-sonar-reporter
-* sonarqube-scanner is necessary to scan JS code very simply, without needing to install any specific tool or (Java) runtime.
+* sonarqube-scanner is necessary to scan JS code very simply, without needing to install any specific tool or (Java) runtime. - https://www.npmjs.com/package/sonarqube-scanner
 * jest-sonar-reporter is a custom results processor for Jest. The processor converts Jest’s output into Sonar’s [generic test data](https://docs.sonarqube.org/display/SONAR/Generic+Test+Data) format.
 ```
 npm install -D sonarqube-scanner jest-sonar-reporter
