@@ -127,5 +127,58 @@ To disable the proxy, run: sudo tailscale funnel -https=443 off
 .\sonar-scanner.bat -D"sonar.projectKey=local-test-project" -D"sonar.sources=.\laundryapp\." -D"sonar.host.url=https://sonarqube.your-server.ts.net" -D"sonar.token=sqp_9bd66c58d57767a3649ccacbd51bee58eb04d4fc"
 ```
 
+## Nodejs Code Evaluation Using Jest
+Reference: https://medium.com/swlh/nodejs-code-evaluation-using-jest-sonarqube-and-docker-f6b41b2c319d
+
+Install Jest on your existing Nodejs project.
+```
+npm install -save jest
+```  
+
+Install sonarqube-scanner, jest-sonar-reporter
+* sonarqube-scanner is necessary to scan JS code very simply, without needing to install any specific tool or (Java) runtime.
+* jest-sonar-reporter is a custom results processor for Jest. The processor converts Jest’s output into Sonar’s [generic test data](https://docs.sonarqube.org/display/SONAR/Generic+Test+Data) format.
+```
+npm install -D sonarqube-scanner jest-sonar-reporter
+```
+
+Add sonar-project.js to the project's root folder
+```
+const SonarqubeScanner = require("sonarqube-scanner").default;
+const sonarqubeScanner = SonarqubeScanner(
+  {
+    serverUrl: "https://sonarqube.your-server.ts.net",
+    token: "sqp_5cbdbc787498ec66ef10c6341a9aeb23aa7a57d6",
+    options: {
+      "sonar.sources": "src",
+      "sonar.tests": "test",
+      "sonar.inclusions": "**", // Entry point of your code
+      "sonar.test.inclusions":
+        "src/**/*.spec.js,src/**/*.spec.jsx,src/**/*.test.js,src/**/*.test.jsx",
+      "sonar.javascript.lcov.reportPaths": "coverage/lcov.info",
+      "sonar.testExecutionReportPaths": "coverage/test-reporter.xml",
+      "sonar.projectName": "laundryapp",
+      "sonar.projectDescription": 'Description for "react-api" project...',
+      "sonar.projectKey": "laundryapp",
+    },
+  },
+  () => {}
+);
+
+module.exports = sonarqubeScanner;
+```
+
+Create directory and file src/test/index.test.js
+```
+test("string with a single number should result in the number itself", () => {
+  expect(1).toBe(1);
+});
+```
+Run
+```
+npm run test
+npm run sonar
+```
+
 
 
