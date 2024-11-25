@@ -44,7 +44,7 @@ Fail2ban is causing a lot of access issues. Delete it.
 rm -rf /etc/fail2ban
 ```
 
-Add trusted devices for web access
+Add trusted devices for web access. These are the IP addresses of your workstation from where you are accessing FreePBX.
 ```
 fwconsole firewall add trusted 10.0.0.23/20
 fwconsole firewall add trusted 100.87.102.97/32
