@@ -86,7 +86,7 @@ sudo netfilter-persistent save
 ```
 Displaying saved rules
 ```
-cat /etc/iptables/rules.v4
+sudo cat /etc/iptables/rules.v4
 ```
 ## Install Tailscale
 ### Install the apt-transport-https plugin
