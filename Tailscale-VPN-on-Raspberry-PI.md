@@ -16,6 +16,11 @@ static ip_address=10.0.0.1/20
 static routers=10.0.0.1
 static domain_name_servers=10.0.0.1 8.8.8.8
 ```
+For Bookworm 64-bit there is no /etc/dhcpd.conf file. Run command
+```
+sudo nmtui
+```
+
 Execute 'route' to check
 ```
 route
