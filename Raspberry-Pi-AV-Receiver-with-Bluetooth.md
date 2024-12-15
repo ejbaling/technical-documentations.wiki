@@ -14,3 +14,6 @@ Kernel version: 6.6
 Debian version: 12 (bookworm)
 Size: 508MB
 ```
+
+## IP Address
+192.168.100.8
