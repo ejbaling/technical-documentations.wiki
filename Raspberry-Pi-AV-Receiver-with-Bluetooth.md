@@ -1,0 +1,10 @@
+# Raspberry Pi AV Receiver with Bluetooth
+
+## Hardware: Raspberry Pi Model B Rev 2
+
+## OS: Raspberry Pi OS Lite 
+Release date: November 19th 2024
+System: 32-bit
+Kernel version: 6.6
+Debian version: 12 (bookworm)
+Size: 508MB
