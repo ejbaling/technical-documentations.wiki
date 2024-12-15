@@ -17,3 +17,6 @@ Size: 508MB
 
 ## IP Address
 192.168.100.8
+
+## References
+https://github.com/nicokaiser/rpi-audio-receiver
