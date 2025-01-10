@@ -127,7 +127,7 @@ To disable the proxy, run: sudo tailscale funnel -https=443 off
 .\sonar-scanner.bat -D"sonar.projectKey=local-test-project" -D"sonar.sources=.\laundryapp\." -D"sonar.host.url=https://sonarqube.your-server.ts.net" -D"sonar.token=sqp_9bd66c58d57767a3649ccacbd51bee58eb04d4fc"
 ```
 
-## Nodejs Code Evaluation Using Jest
+## Nodejs Code Evaluation Using Jest (This is what is currently used in most of my projects (e.g. react-api)
 Reference: https://medium.com/swlh/nodejs-code-evaluation-using-jest-sonarqube-and-docker-f6b41b2c319d
 
 Install Jest on your existing Nodejs project.
