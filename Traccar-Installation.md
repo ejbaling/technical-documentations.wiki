@@ -63,6 +63,6 @@ Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access th
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
-
-
+## Setup Client Device SinoTrack ST-901
+[st-901-user-manual-2-pdf.pdf](https://github.com/user-attachments/files/18387938/st-901-user-manual-2-pdf.pdf)
 
