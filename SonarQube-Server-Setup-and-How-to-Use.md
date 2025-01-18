@@ -180,5 +180,8 @@ npm run test
 npm run sonar
 ```
 
+## Configure SonarQube for a .NET Core application, along with Unit Tests
+https://medium.com/@fradkilo700/configure-sonarqube-for-a-net-core-application-along-with-unit-tests-311bf115a251
+
 
 
