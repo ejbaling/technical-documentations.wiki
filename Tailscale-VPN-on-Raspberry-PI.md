@@ -1,5 +1,10 @@
 
 # Tailscale VPN on Raspberry PI
+Hardware: Run `cat /proc/cpuinfo` to get the model
+```
+Raspberry Pi 3 Model B Plus Rev 1.3
+```
+
 OS: Raspberry PI
 ```
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
