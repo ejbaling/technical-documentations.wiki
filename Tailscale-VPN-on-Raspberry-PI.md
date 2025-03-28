@@ -6,6 +6,11 @@ Raspberry Pi 3 Model B Plus Rev 1.3
 ```
 
 OS: Raspberry PI
+Run to get OS details
+```
+cat /etc/os-release
+```
+
 ```
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
 NAME="Debian GNU/Linux"
