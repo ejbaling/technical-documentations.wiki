@@ -23,7 +23,12 @@ SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 ```
 
-## Set a static IP address on eth0
+## For Bookworm 64-bit there is no /etc/dhcpd.conf file. Run command
+```
+sudo nmtui
+```
+
+## Set a static IP address on eth0 (Skip if using Bookworm)
 ```
 sudo nano /etc/dhcpcd.conf
 ```
@@ -37,11 +42,6 @@ static ip_address=10.0.0.1/20
 static routers=10.0.0.1
 static domain_name_servers=10.0.0.1 8.8.8.8
 ```
-For Bookworm 64-bit there is no /etc/dhcpd.conf file. Run command
-```
-sudo nmtui
-```
-
 Execute 'route' to check
 ```
 route
