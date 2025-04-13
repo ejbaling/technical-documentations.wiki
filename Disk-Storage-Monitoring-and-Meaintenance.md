@@ -41,6 +41,15 @@ displays all SMART information for a hard drive. Use this link as reference http
 sudo smartctl -all /dev/sdb
 ```
 
+## Manual Test
+This will run in background
+```
+sudo smartctl -t long /dev/sdb
+```
+## Check status of test
+```
+sudo smartctl -l selftest /dev/sdb
+```
 ## Setting up a script to monitor this regularly or email alerts
 Step-by-Step Setup
 ### 1. Install Required Tools
