@@ -56,7 +56,10 @@ http://10.0.0.132
 ## Install Tailscale
 curl -fsSL https://tailscale.com/install.sh | sh
 
-Log in to start using Tailscale by running: sudo tailscale up
+Log in to start using Tailscale by running:
+```
+sudo tailscale up --accept-routes --login-server=https://login.tailscale.com
+```
 
 ## Setup Tailscale Funnel
 Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access the website using the tailnet domain (e.g. `https://myserver.tailc2bda.ts.net`).The server can be a virtual machine running on Proxmox.
