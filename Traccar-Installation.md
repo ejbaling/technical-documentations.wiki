@@ -69,7 +69,7 @@ sudo tailscale cert myserver.tailc2bda.ts.net
 ## Setup Tailscale Funnel
 Run `sudo tailscale funnel --bg 80` to expose the web server publicly. Access the website using the tailnet domain (e.g. `https://myserver.tailc2bda.ts.net`).The server can be a virtual machine running on Proxmox.
 
-_### **At this stage, try first if it is working already. Disable proxy if not.**_
+**At this stage, try first if it is working already. Disable proxy if not.**
 
 To disable the proxy, run: `sudo tailscale funnel -https=443 off`
 
