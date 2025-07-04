@@ -23,7 +23,7 @@ SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 ```
 
-## For Bookworm 64-bit there is no /etc/dhcpd.conf file. Run command
+## For Bookworm 64-bit, Bullseye there is no /etc/dhcpd.conf file. Run command
 ```
 sudo nmtui
 ```
